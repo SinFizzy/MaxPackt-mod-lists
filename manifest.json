@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "minLauncherVersion": null,
-  "generatedAt": "2026-12-13T20:55:24.1778811+00:00",
+  "generatedAt": "2026-12-22T02:23:19.7343654+00:00",
   "server": {
     "id": "host-test",
     "name": "Host Test",
@@ -25,12 +25,12 @@
     {
       "id": "wwwubster-BaseAndCraftingQoL",
       "name": "BaseAndCraftingQoL",
-      "version": "1.0.20",
+      "version": "1.0.31",
       "source": "thunderstore",
-      "url": "https://thunderstore.io/package/download/wwwubster/BaseAndCraftingQoL/1.0.20/",
-      "sha256": "c85adf8d60b38e2ef784ecb03c22d09fb8ccedea42934fff877e83c05bd18d24",
-      "sizeBytes": 31416,
-      "updated": "2026-12-10",
+      "url": "https://thunderstore.io/package/download/wwwubster/BaseAndCraftingQoL/1.0.31/",
+      "sha256": "958dc23b9472439d64d0650f64e6aa700b1d3423a2f7133396d403c83f4514bc",
+      "sizeBytes": 49996,
+      "updated": "2026-12-21",
       "added": "2026-12-10",
       "side": "client",
       "required": false
@@ -38,12 +38,12 @@
     {
       "id": "korCaptain-CaptainSkillTree",
       "name": "CaptainSkillTree",
-      "version": "3.0.259",
+      "version": "3.0.264",
       "source": "thunderstore",
-      "url": "https://thunderstore.io/package/download/korCaptain/CaptainSkillTree/3.0.259/",
-      "sha256": "b00cee12a52989543f734c609c1f01727ef410a7662f232d27068eb9ed393120",
-      "sizeBytes": 77915749,
-      "updated": "2026-12-10",
+      "url": "https://thunderstore.io/package/download/korCaptain/CaptainSkillTree/3.0.264/",
+      "sha256": "a8ca3da6862423bef8dabac73a78b62cbacc5db57aada85eadb51c553e446fc2",
+      "sizeBytes": 77991455,
+      "updated": "2026-12-21",
       "added": "2026-12-01",
       "side": "both",
       "required": true
@@ -88,5 +88,6 @@
       "required": true
     }
   ],
+  "packs": [],
   "signature": null
 }
